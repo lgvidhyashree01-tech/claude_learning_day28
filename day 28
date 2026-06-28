@@ -1,0 +1,14 @@
+*What you learned*
+1. *Risk scoring systems*: Used Claude to model hospital admission logic with a live "readiness score" based on multiple risk factors
+2. *Multi-variable workflows*: Built conditional logic for PA status, documentation, insurance, bed availability, and clinical risk all affecting one outcome
+3. *Decision support design*: Created Governance Snapshot + Final Admission Decision screens that mirror real hospital admin dashboards
+4. *Scenario simulation*: Tested different diagnosis types, admission types, and PA outcomes to see how readiness changes
+5. *Action-based improvement*: Implemented workflow actions users take to actively reduce risk and improve score vs just viewing status
+6. *Operational thinking*: Learned how hospitals balance clinical need vs admin/financial readiness before admitting patients.
+
+*Tools used*  
+*Claude.ai* - Complex healthcare workflow + scoring logic generation  
+*HTML5 + CSS3 + Vanilla JS* - Forms, conditional UI, risk calculators, dashboard views  
+*Browser* - Local testing, no backend/API needed  
+*GitHub* - Day28 folder for simulator, screenshots, learnings  
+*Markdown* - http://day28.md for documenting risk logic + key takeaways  
